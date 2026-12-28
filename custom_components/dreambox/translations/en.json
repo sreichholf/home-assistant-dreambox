@@ -60,5 +60,50 @@
           }
         }
       }
+    },
+    "entity": {
+      "button": {
+        "deep_standby": {
+          "name": "Deep standby"
+        },
+        "reboot": {
+          "name": "Reboot"
+        },
+        "restart_gui": {
+          "name": "Restart GUI"
+        }
+      },
+      "remote": {
+        "remote": {
+          "name": "Remote control"
+        }
+      },
+      "sensor": {
+        "snr_db": {
+          "name": "Signal-to-noise ratio"
+        },
+        "snr": {
+          "name": "Signal quality"
+        },
+        "ber": {
+          "name": "Bit error rate"
+        },
+        "agc": {
+          "name": "Signal strength (AGC)"
+        },
+        "storage_free": {
+          "name": "Free recording space"
+        }
+      },
+      "calendar": {
+        "timers": {
+          "name": "Timers"
+        }
+      },
+      "notify": {
+        "message": {
+          "name": "Message"
+        }
+      }
     }
-  }
+}
