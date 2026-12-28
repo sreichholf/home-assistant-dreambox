@@ -1,0 +1,47 @@
+{
+  "entity": {
+    "button": {
+      "deep_standby": {
+        "default": "mdi:power-off"
+      },
+      "reboot": {
+        "default": "mdi:restart"
+      },
+      "restart_gui": {
+        "default": "mdi:television-guide"
+      }
+    },
+    "remote": {
+      "remote": {
+        "default": "mdi:remote"
+      }
+    },
+    "calendar": {
+      "timers": {
+        "default": "mdi:calendar-clock"
+      }
+    },
+    "notify": {
+      "message": {
+        "default": "mdi:message-text"
+      }
+    },
+    "sensor": {
+      "snr_db": {
+        "default": "mdi:signal-variant"
+      },
+      "snr": {
+        "default": "mdi:signal"
+      },
+      "ber": {
+        "default": "mdi:alert-circle-outline"
+      },
+      "agc": {
+        "default": "mdi:signal-cellular-outline"
+      },
+      "storage_free": {
+        "default": "mdi:harddisk"
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "entity": {
+    "button": {
+      "deep_standby": {
+        "name": "Tiefschlaf"
+      },
+      "reboot": {
+        "name": "Neu starten"
+      },
+      "restart_gui": {
+        "name": "Oberfläche neu starten"
+      }
+    },
+    "remote": {
+      "remote": {
+        "name": "Fernbedienung"
+      }
+    },
+    "sensor": {
+      "snr_db": {
+        "name": "Signal-Rausch-Abstand"
+      },
+      "snr": {
+        "name": "Signalqualität"
+      },
+      "ber": {
+        "name": "Bitfehlerrate"
+      },
+      "agc": {
+        "name": "Signalstärke (AGC)"
+      },
+      "storage_free": {
+        "name": "Freier Aufnahmespeicher"
+      }
+    },
+    "calendar": {
+      "timers": {
+        "name": "Aufnahmetimer"
+      }
+    },
+    "notify": {
+      "message": {
+        "name": "Nachricht"
+      }
+    }
+  }
+}
